@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:21:30.062664+00:00",
+  "generated_at": "2026-11-30T01:58:14.316085+00:00",
   "source": "bookwhen",
   "events": [
     {
@@ -22,7 +22,7 @@
       "end_at": "2026-12-06T12:15:00.000+00:00",
       "cancelled_at": null,
       "attendee_limit": 12,
-      "attendee_count": 8,
+      "attendee_count": 10,
       "waiting_list": true,
       "tags": "Signature; signature",
       "location": "The Wellness Barn Edinburgh / The Wellness Barn 111a Swanston Road / Edinburgh / EH10 7DS",
