@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:29:49.550729+00:00",
+  "generated_at": "2026-12-03T19:34:35.265485+00:00",
   "source": "bookwhen",
   "events": [
     {
@@ -8,8 +8,8 @@
       "start_at": "2026-12-06T10:00:00.000+00:00",
       "end_at": "2026-12-06T12:15:00.000+00:00",
       "cancelled_at": null,
-      "attendee_limit": 10,
-      "attendee_count": 10,
+      "attendee_limit": 12,
+      "attendee_count": 12,
       "waiting_list": true,
       "tags": "Signature; signature",
       "location": "The Wellness Barn Edinburgh / The Wellness Barn 111a Swanston Road / Edinburgh / EH10 7DS",
@@ -22,7 +22,7 @@
       "end_at": "2026-12-15T20:30:00.000+00:00",
       "cancelled_at": null,
       "attendee_limit": 14,
-      "attendee_count": 5,
+      "attendee_count": 6,
       "waiting_list": true,
       "tags": "switchoff; Signature; signature",
       "location": "Fern Bothy / The Bruiser House, Steading / Longniddry / EH32 0QJ",
@@ -69,7 +69,7 @@
     },
     {
       "event_id": "ev-sq7el-20270116133000",
-      "title": "Signature journey - The Big Reset \u2013 Break the Cycle",
+      "title": "Signature journey - The Big Reset \u2013 Break the Cycle | Longniddry",
       "start_at": "2027-01-16T13:30:00.000+00:00",
       "end_at": "2027-01-16T16:00:00.000+00:00",
       "cancelled_at": null,
@@ -105,6 +105,19 @@
       "tags": "",
       "location": "Cousland Village Hall / Quarrybank / Cousland / Dalkeith / Midlothian / EH22 2NT",
       "booking_url": "https://bookwhen.com/ctrlaltbreathe/e/ev-sk42q-20270125190000"
+    },
+    {
+      "event_id": "ev-snyw5-20270130141500",
+      "title": "SIGNATURE | Letting Go & Moving On | Edinburgh",
+      "start_at": "2027-01-30T14:15:00.000+00:00",
+      "end_at": "2027-01-30T16:45:00.000+00:00",
+      "cancelled_at": null,
+      "attendee_limit": 1,
+      "attendee_count": 0,
+      "waiting_list": true,
+      "tags": "",
+      "location": "Gorgie Church - Gorgie and Palmerston Place Church / 190-192 Gorgie Road / Edinburgh / EH11 2NX",
+      "booking_url": "https://bookwhen.com/ctrlaltbreathe/e/ev-snyw5-20270130141500"
     }
   ]
 }
