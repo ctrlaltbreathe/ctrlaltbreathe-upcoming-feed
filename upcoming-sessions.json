@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:17:03.096416+00:00",
+  "generated_at": "2026-12-04T19:15:03.601739+00:00",
   "source": "bookwhen",
   "events": [
     {
@@ -56,9 +56,9 @@
     },
     {
       "event_id": "ev-sk42q-20270111190000",
-      "title": "January Reset \u2013 Release. Rediscover. Move Forward ",
+      "title": "Try 9D Breathwork: The Awakening | Cousland",
       "start_at": "2027-01-11T19:00:00.000+00:00",
-      "end_at": "2027-01-11T21:00:00.000+00:00",
+      "end_at": "2027-01-11T20:30:00.000+00:00",
       "cancelled_at": null,
       "attendee_limit": 16,
       "attendee_count": 0,
@@ -81,30 +81,17 @@
       "booking_url": "https://bookwhen.com/ctrlaltbreathe/e/ev-sq7el-20270116133000"
     },
     {
-      "event_id": "ev-sk42q-20270118190000",
-      "title": "January Reset \u2013 Release. Rediscover. Move Forward ",
-      "start_at": "2027-01-18T19:00:00.000+00:00",
-      "end_at": "2027-01-18T21:00:00.000+00:00",
+      "event_id": "ev-sw94x-20270117180000",
+      "title": "Try 9D Breathwork: The Awakening | Wellness Barn, Edinburgh",
+      "start_at": "2027-01-17T18:00:00.000+00:00",
+      "end_at": "2027-01-17T19:30:00.000+00:00",
       "cancelled_at": null,
-      "attendee_limit": 16,
+      "attendee_limit": 12,
       "attendee_count": 0,
       "waiting_list": true,
       "tags": "",
-      "location": "Cousland Village Hall / Quarrybank / Cousland / Dalkeith / Midlothian / EH22 2NT",
-      "booking_url": "https://bookwhen.com/ctrlaltbreathe/e/ev-sk42q-20270118190000"
-    },
-    {
-      "event_id": "ev-sk42q-20270125190000",
-      "title": "January Reset \u2013 Release. Rediscover. Move Forward ",
-      "start_at": "2027-01-25T19:00:00.000+00:00",
-      "end_at": "2027-01-25T21:00:00.000+00:00",
-      "cancelled_at": null,
-      "attendee_limit": 16,
-      "attendee_count": 0,
-      "waiting_list": true,
-      "tags": "",
-      "location": "Cousland Village Hall / Quarrybank / Cousland / Dalkeith / Midlothian / EH22 2NT",
-      "booking_url": "https://bookwhen.com/ctrlaltbreathe/e/ev-sk42q-20270125190000"
+      "location": "The Wellness Barn Edinburgh / The Wellness Barn 111a Swanston Road / Edinburgh / EH10 7DS",
+      "booking_url": "https://bookwhen.com/ctrlaltbreathe/e/ev-sw94x-20270117180000"
     },
     {
       "event_id": "ev-snyw5-20270130141500",
