@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-06T19:20:40.854877+00:00",
+  "generated_at": "2026-12-07T01:54:56.777147+00:00",
   "source": "bookwhen",
   "events": [
-    {
-      "event_id": "ev-sqwl2-20261206100000",
-      "title": "SIGNATURE | 9DMT Trip: An Experience Beyond the Ordinary | Edinburgh",
-      "start_at": "2026-12-06T10:00:00.000+00:00",
-      "end_at": "2026-12-06T12:15:00.000+00:00",
-      "cancelled_at": null,
-      "attendee_limit": 12,
-      "attendee_count": 12,
-      "waiting_list": true,
-      "tags": "Signature; signature",
-      "location": "The Wellness Barn Edinburgh / The Wellness Barn 111a Swanston Road / Edinburgh / EH10 7DS",
-      "booking_url": "https://bookwhen.com/ctrlaltbreathe/e/ev-sqwl2-20261206100000"
-    },
     {
       "event_id": "ev-sntti-20261215190000",
       "title": "The Pre-Christmas Reset: The Sovereign Breath",
