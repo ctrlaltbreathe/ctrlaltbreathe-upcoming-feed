@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:15:28.977002+00:00",
+  "generated_at": "2026-12-10T19:53:05.736463+00:00",
   "source": "bookwhen",
   "events": [
     {
@@ -9,7 +9,7 @@
       "end_at": "2026-12-15T20:30:00.000+00:00",
       "cancelled_at": null,
       "attendee_limit": 14,
-      "attendee_count": 6,
+      "attendee_count": 9,
       "waiting_list": true,
       "tags": "switchoff; Signature; signature",
       "location": "Fern Bothy / The Bruiser House, Steading / Longniddry / EH32 0QJ",
@@ -81,17 +81,17 @@
       "booking_url": "https://bookwhen.com/ctrlaltbreathe/e/ev-sw94x-20270117180000"
     },
     {
-      "event_id": "ev-snyw5-20270130141500",
+      "event_id": "ev-snyw5-20270130111500",
       "title": "SIGNATURE | Letting Go & Moving On | Edinburgh",
-      "start_at": "2027-01-30T14:15:00.000+00:00",
-      "end_at": "2027-01-30T16:45:00.000+00:00",
+      "start_at": "2027-01-30T11:15:00.000+00:00",
+      "end_at": "2027-01-30T13:45:00.000+00:00",
       "cancelled_at": null,
       "attendee_limit": 1,
       "attendee_count": 0,
       "waiting_list": true,
       "tags": "",
       "location": "Gorgie Church - Gorgie and Palmerston Place Church / 190-192 Gorgie Road / Edinburgh / EH11 2NX",
-      "booking_url": "https://bookwhen.com/ctrlaltbreathe/e/ev-snyw5-20270130141500"
+      "booking_url": "https://bookwhen.com/ctrlaltbreathe/e/ev-snyw5-20270130111500"
     }
   ]
 }
