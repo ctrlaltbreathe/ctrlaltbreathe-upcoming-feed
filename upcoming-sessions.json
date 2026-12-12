@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:17:08.797901+00:00",
+  "generated_at": "2026-12-12T20:49:22.680960+00:00",
   "source": "bookwhen",
   "events": [
     {
@@ -61,7 +61,7 @@
       "end_at": "2027-01-16T16:00:00.000+00:00",
       "cancelled_at": null,
       "attendee_limit": 14,
-      "attendee_count": 2,
+      "attendee_count": 3,
       "waiting_list": true,
       "tags": "Signature; signature",
       "location": "Fern Bothy / The Bruiser House, Steading / Longniddry / EH32 0QJ",
