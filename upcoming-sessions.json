@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-17T13:19:35.238692+00:00",
+  "generated_at": "2026-12-17T19:04:32.242833+00:00",
   "source": "bookwhen",
   "events": [
+    {
+      "event_id": "ev-sqqgl-20261230191500",
+      "title": "SWITCH OFF | Rest your busy mind | ONLINE",
+      "start_at": "2026-12-30T19:15:00.000+00:00",
+      "end_at": "2026-12-30T20:30:00.000+00:00",
+      "cancelled_at": null,
+      "attendee_limit": 10,
+      "attendee_count": 0,
+      "waiting_list": true,
+      "tags": "switchoff",
+      "location": "Zoom - Online",
+      "booking_url": "https://bookwhen.com/ctrlaltbreathe/e/ev-sqqgl-20261230191500"
+    },
     {
       "event_id": "ev-sk42q-20270111190000",
       "title": "Try 9D Breathwork: The Awakening | Cousland",
