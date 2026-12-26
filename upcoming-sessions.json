@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:56:28.832353+00:00",
+  "generated_at": "2026-12-26T19:26:29.428209+00:00",
   "source": "bookwhen",
   "events": [
     {
@@ -22,7 +22,7 @@
       "end_at": "2027-01-11T20:30:00.000+00:00",
       "cancelled_at": null,
       "attendee_limit": 16,
-      "attendee_count": 0,
+      "attendee_count": 1,
       "waiting_list": true,
       "tags": "",
       "location": "Cousland Village Hall / Quarrybank / Cousland / Dalkeith / Midlothian / EH22 2NT",
