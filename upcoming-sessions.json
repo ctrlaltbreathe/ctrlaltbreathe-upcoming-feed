@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:53:23.871988+00:00",
+  "generated_at": "2026-12-28T11:44:40.609528+00:00",
   "source": "bookwhen",
   "events": [
     {
@@ -48,7 +48,7 @@
       "end_at": "2027-01-17T19:30:00.000+00:00",
       "cancelled_at": null,
       "attendee_limit": 12,
-      "attendee_count": 4,
+      "attendee_count": 5,
       "waiting_list": true,
       "tags": "",
       "location": "The Wellness Barn Edinburgh / The Wellness Barn 111a Swanston Road / Edinburgh / EH10 7DS",
